@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#07182b"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>青岛 — 威海 | 冬日海岸旅行手册</title>
+<style>
+:root{--bg:#07182b;--panel:#10263d;--panel2:#142e47;--ink:#f3eee4;--muted:#aab8c6;--gold:#d8b47b;--line:rgba(235,239,241,.13);--safe:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","PingFang SC","Microsoft YaHei",sans-serif;line-height:1.55}button,input,textarea{font:inherit}button{cursor:pointer}
+.hero{min-height:88svh;display:flex;flex-direction:column;justify-content:flex-end;padding:36px 25px 34px;background:linear-gradient(180deg,rgba(5,19,34,.08),rgba(5,19,34,.22) 40%,#07182b 100%),url('https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1800&q=85') center/cover}
+.kicker,.eyebrow{font-size:11px;letter-spacing:.19em;text-transform:uppercase;color:var(--gold)}h1{font-family:Georgia,"Songti SC",serif;font-weight:400;font-size:clamp(42px,12vw,64px);line-height:1.08;margin:14px 0}h2{font-family:Georgia,"Songti SC",serif;font-weight:400;font-size:32px;margin:6px 0 8px}h3{font-size:17px;font-weight:550;margin:0 0 8px}.hero p{color:#e1e4e5;margin:5px 0}.hero .date{font-size:13px;letter-spacing:.12em;margin-top:15px}
+main{max-width:760px;margin:auto;padding:0 20px 110px}.section{padding:42px 0 12px}.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:18px}.sub{color:var(--muted);font-size:13px}.rule{height:1px;background:var(--line);margin:20px 0}
+.pillrow{display:flex;gap:8px;overflow-x:auto;padding:3px 0 12px;scrollbar-width:none}.pillrow::-webkit-scrollbar{display:none}.pill{border:1px solid var(--line);background:transparent;color:var(--muted);border-radius:99px;padding:9px 15px;white-space:nowrap;font-size:13px}.pill.active{background:var(--gold);color:#172333;border-color:var(--gold)}
+.dayrow{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin:18px 0}.daybtn{border:0;border-bottom:1px solid var(--line);background:transparent;color:var(--muted);padding:10px 2px;text-align:left}.daybtn strong{display:block;font-size:12px;letter-spacing:.08em}.daybtn span{font-size:11px}.daybtn.active{color:var(--ink);border-color:var(--gold)}.daybtn.active strong{color:var(--gold)}
+.notice{border-left:2px solid var(--gold);padding:10px 13px;background:rgba(216,180,123,.08);font-size:13px;color:#e8dfd1;margin:14px 0 20px}
+.timeline{border-left:1px solid rgba(216,180,123,.55);margin:22px 0 0 7px;padding-left:19px}.stop{position:relative;padding:0 0 24px}.stop:before{content:"";position:absolute;width:7px;height:7px;border-radius:50%;background:var(--gold);left:-23px;top:7px}.time{font-size:11px;color:var(--gold);letter-spacing:.1em}.stop p{margin:4px 0;color:var(--muted);font-size:13px}.meta{font-size:12px;color:#d4dce2;margin-top:6px}
+.card{background:linear-gradient(145deg,rgba(25,49,72,.88),rgba(13,33,53,.92));border:1px solid var(--line);border-radius:18px;padding:17px;margin:12px 0}.card p{margin:5px 0;color:var(--muted);font-size:13px}.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}.two .card{margin:0}.label{font-size:10px;letter-spacing:.16em;color:var(--gold);text-transform:uppercase}
+.list{padding-left:18px;color:var(--muted);font-size:13px}.list li{margin:7px 0}.small{font-size:11px;color:var(--muted)}a{color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(216,180,123,.35)}
+.toolbar{display:flex;gap:8px;flex-wrap:wrap}.textbtn{border:1px solid var(--line);border-radius:99px;background:transparent;color:var(--ink);padding:9px 13px;font-size:12px}.textbtn.primary{background:var(--gold);color:#172333;border-color:var(--gold)}
+details{border-bottom:1px solid var(--line);padding:14px 0}summary{cursor:pointer;list-style:none;font-size:14px}summary::-webkit-details-marker{display:none}summary:after{content:"＋";float:right;color:var(--gold)}details[open] summary:after{content:"－"}
+input,textarea{width:100%;background:#0a2035;border:1px solid var(--line);border-radius:12px;padding:11px;color:var(--ink);margin:5px 0 10px}textarea{min-height:90px}
+.bottom{position:fixed;z-index:10;bottom:0;left:0;right:0;padding:12px 16px calc(10px + var(--safe));background:rgba(7,24,43,.84);backdrop-filter:blur(22px);border-top:1px solid var(--line);display:flex;justify-content:space-around}.bottom button{border:0;background:none;color:#9eacba;font-size:12px;padding:7px 5px}.bottom button.active{color:var(--gold)}
+.page{display:none}.page.active{display:block}.footer-note{font-size:11px;color:#8798a8;text-align:center;padding:25px 0}
+.check{display:flex;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line);font-size:13px;color:var(--muted)}.check input{width:auto;margin:0;accent-color:var(--gold)}
+@media(min-width:700px){.hero{min-height:620px;border-radius:0 0 28px 28px;padding-left:max(30px,calc((100vw - 760px)/2))}main{padding-left:28px;padding-right:28px}.bottom{left:50%;transform:translateX(-50%);width:min(100%,760px);border-radius:18px 18px 0 0}}
+</style>
+</head>
+<body>
+<header class="hero" id="top"><div class="kicker">A winter coast journal · 2027</div><h1>青岛 — 威海</h1><p>四天，遇见更大的海。</p><p class="date">2027.02.01 — 02.04　 /　 HANGZHOU → QINGDAO → WEIHAI</p></header>
+<main>
+<section class="page active" id="journey">
+ <div class="section"><div class="eyebrow">The journey</div><h2>把时间留给海</h2><p class="sub">一个人的冬日海岸旅行。每天只安排一到两个重点，其他时间交给散步、吃饭和临时起意。</p>
+ <div class="two"><div class="card"><div class="label">Departure</div><h3>杭州出发</h3><p>2月1日 21:55 起飞<br>约 23:50 抵达青岛胶东机场</p></div><div class="card"><div class="label">Return</div><h3>平安回家</h3><p>2月4日 21:00 后起飞<br>2月5日除夕前到家</p></div></div>
+ <div class="notice">冬季海边风寒明显。海岸线安排以“看海、拍照、短时步行”为主，不安排下海游泳；遇结冰、强风或大浪时，以安全为先。</div></div>
+ <div class="section"><div class="eyebrow">Before you go</div><h2>出发前确认</h2>
+ <details open><summary>交通与住宿</summary><ul class="list"><li>青岛住宿：五四广场附近，2月1日、2月2日两晚。</li><li>威海住宿：火炬八街／国际海水浴场附近，2月3日一晚。</li><li>青岛—威海往返高铁：优先比较青岛站、青岛北站至威海站的车次；以 12306 当日可售班次为准，暂不虚构车次和票价。</li><li>2月1日深夜抵达，地铁是否仍运营需按落地时间核对；若错过末班，直接网约车至酒店。</li></ul></details>
+ <details><summary>冬季行李</summary><ul class="list"><li>防风外套、保暖中层、围巾、手套、帽子；海边体感温度通常低于市区。</li><li>防滑、防水鞋底；海边礁石、台阶和阴面路段可能结冰。</li><li>充电宝、身份证、常用药、润唇膏、护手霜。</li></ul></details>
+ </div>
+</section>
+<section class="page" id="itinerary">
+ <div class="section"><div class="eyebrow">Itinerary / 4 days</div><h2>每日行程</h2><p class="sub">先选天气，再选日期。天气方案会整体替换四天内容。</p>
+ <div class="label">Weather plan</div><div class="pillrow" id="weatherTabs"><button class="pill active" data-weather="sun">晴天</button><button class="pill" data-weather="cloud">阴天</button><button class="pill" data-weather="rain">雨天</button><button class="pill" data-weather="snow">雪天</button></div>
+ <div class="notice" id="weatherNote">晴天方案：优先海岸步行与观景，海边停留仍需留意风力。</div>
+ <div class="dayrow" id="dayTabs"><button class="daybtn active" data-day="0"><strong>DAY 01</strong><span>02.01 周一</span></button><button class="daybtn" data-day="1"><strong>DAY 02</strong><span>02.02 周二</span></button><button class="daybtn" data-day="2"><strong>DAY 03</strong><span>02.03 周三</span></button><button class="daybtn" data-day="3"><strong>DAY 04</strong><span>02.04 周四</span></button></div>
+ <div id="dayContent"></div>
+ </div>
+</section>
+<section class="page" id="moments">
+ <div class="section"><div class="eyebrow">Moments</div><h2>旅行日记</h2><p class="sub">写下今天记住的片段。内容保存在当前设备浏览器。</p>
+ <label class="small">日期</label><select id="journalDay"><option>02.01 初见青岛</option><option>02.02 海风与旧城</option><option>02.03 向北看海</option><option>02.04 最后的海岸线</option></select>
+ <textarea id="journalText" placeholder="今天的海是什么颜色？"></textarea><button class="textbtn primary" id="saveJournal">保存日记</button><div id="journalList"></div>
+ <div class="rule"></div><h3>照片记录</h3><p class="sub">可从手机相册选择照片；照片仅在本次页面会话中预览，建议同时保存到自己的相册。</p><input type="file" id="photoInput" accept="image/*" multiple><div id="photoPreview" class="two"></div>
+ </div>
+</section>
+<section class="page" id="essentials">
+ <div class="section"><div class="eyebrow">Essentials</div><h2>旅行工具</h2>
+ <h3>旅行账本</h3><div class="two"><div><label class="small">项目</label><input id="expenseName" placeholder="例如：晚餐"></div><div><label class="small">金额（元）</label><input id="expenseAmount" type="number" min="0" placeholder="68"></div></div><button class="textbtn primary" id="addExpense">记一笔</button><p id="expenseTotal" class="sub">累计支出：¥0</p><div id="expenseList"></div>
+ <div class="rule"></div><h3>出行清单</h3><div id="packing"></div>
+ <div class="rule"></div><h3>实用信息</h3>
+ <details open><summary>青岛机场进出城</summary><p class="sub">2026年9月青岛地铁8号线南段已开通，五四广场可乘8号线直达胶东机场，官方信息称最快约40分钟。2月1日深夜抵达仍需核对末班车；2月4日返程建议预留充足安检与交通缓冲。</p><p><a href="https://www.qingdao.gov.cn/ywdt/zwyw/202609/t20260923_10737936.shtml" target="_blank">查看青岛政务网地铁信息</a></p></details>
+ <details><summary>威海冬季交通</summary><p class="sub">威海公交曾发布冬季定制线路及火炬八街—威高广场线路，但班次会调整。出发前用威海公交官方 APP 或现场电子站牌核实，不把往年班次当作 2027 年保证。</p><p><a href="https://qsyxxgk.weihai.gov.cn/art/2024/12/20/art_85604_5123207.html" target="_blank">参考威海公交冬游线路公告</a></p></details>
+ <details><summary>海边安全</summary><ul class="list"><li>不攀越护栏，不靠近浪涌拍打的礁石边缘。</li><li>遇结冰路面缩短步行，必要时改乘车或取消海岸段。</li><li>国际海水浴场冬季不是游泳开放期；非开放期无救援措施，不下海。</li></ul></details>
+ <details><summary>特产采购建议</summary><p class="sub">优先选择海米、紫菜、干海带等干货及独立包装糕点。购买时看生产日期、配料表、密封状态和保质期；海鲜干货注意防潮密封。液体、膏状食品及含冰袋/冰鲜食品需按承运航司和机场安检规定确认，避免携带活鲜、汤汁或气味强烈且包装不合规的食品。</p></details>
+ </div>
+</section>
+<div class="footer-note">QINGDAO — WEIHAI · 2027<br>本手册为行前规划工具，交通班次、天气、营业时间及价格以出发前官方信息为准。</div>
+</main>
+<nav class="bottom"><button class="active" data-page="journey">Journey</button><button data-page="itinerary">Itinerary</button><button data-page="moments">Moments</button><button data-page="essentials">Essentials</button></nav>
+<script>
+const plans={
+sun:{note:"晴天方案：优先海岸步行与观景，海边停留仍需留意风力。",days:[
+{title:"初见青岛",place:"杭州 → 青岛",intro:"深夜抵达，只完成进城和入住，不安排夜游。",stops:[["21:55","杭州萧山机场起飞","按航班信息提前抵达；起飞时间以机票为准。"],["约23:50","青岛胶东国际机场","取行李后查看地铁8号线末班；若已停运，网约车至五四广场附近酒店。"],["深夜","入住休息","建议提前告知酒店预计到店时间，确认深夜前台可办理入住。"]],meal:"机场简餐或提前准备少量食物；深夜不把未核实营业的餐馆写进计划。",cost:"机场至酒店交通按实际打车/地铁结算；不预设固定金额。"},
+{title:"海风与旧城",place:"五四广场 · 奥帆中心 · 栈桥",intro:"今天只抓住一条海岸线：从城市地标走向老城海边。",stops:[["09:30","五四广场","从酒店慢慢出发，先看浮山湾城市海岸；预留拍照和早餐时间。"],["11:00","奥帆中心 / 情人坝外围","沿海步行看港湾与帆船设施；是否开放到具体区域以现场公告为准。"],["12:30","午餐：青岛菜 / 鱼水饺","可考虑船歌鱼水饺万象城店（山东路6号甲华润万象城B1层B127）；参考营业 10:00–21:00、人均约¥100，出发前电话确认。"],["14:30","栈桥与青岛湾","冬季海鸥季通常延续至次年4月；适合观鸥和海边散步，注意风大时缩短停留。"],["16:30","中山路一带自由活动","找咖啡馆休息，或按体力沿老城街区慢走；不强制打卡。"],["傍晚","返回五四广场附近","晚餐可选蛤蜊、鲅鱼水饺、当地啤酒；饮酒后不驾驶。"]],meal:"船歌鱼水饺为可核实的备选，不代表必须消费；想吃本地家常海鲜可现场比较菜单和价格。",cost:"船歌参考人均约¥100；其余交通、餐饮按实际消费。"},
+{title:"向北看海",place:"青岛 → 威海 · 火炬八街",intro:"上午离开青岛，下午把时间留给威海北岸。高铁班次需临近在12306确认。",stops:[["上午","酒店退房 → 青岛站/青岛北站","根据实际车票选择车站；至少提前45–60分钟到站。不要先假定一定从青岛站出发。"],["车程约1.5–2.5小时","高铁至威海站","车程随车次变化；以12306购票页面为准。"],["抵达后","威海站 → 酒店寄存行李","公交/网约车前往火炬八街或国际海水浴场附近住宿；先确认入住和行李寄存。"],["下午","火炬八街","沿坡道向海边走，注意道路通行和车辆；拍照不要站在车行道中央。"],["随后","国际海水浴场海岸","冬季只观海散步，不下海；海风强或结冰则减少停留。"],["晚餐","威海本地海鲜 / 海肠捞饭","可考虑老妈疙瘩汤渔港路店（渔港路33-6号）；参考人均¥89、午晚市营业，具体以门店当日为准。"]],meal:"海肠捞饭、海鲜疙瘩汤可作为威海特色尝试；点餐前问清时价海鲜单价和份量。",cost:"高铁票价以12306为准；威海餐饮参考人均¥89上下，海鲜时价另计。"},
+{title:"最后的海岸线",place:"威海 → 青岛 → 杭州",intro:"返程日不安排远距离景点。优先保证高铁衔接、机场交通和航班。",stops:[["08:00","早餐、退房","确认随身行李、证件和酒店退房；可在附近短暂看海。"],["上午","威海站 → 青岛","选择能为晚间航班留下充足缓冲的高铁；不要卡点买车票。"],["中午—下午","青岛市区轻量停留","行李可寄存再活动；若天气好，可在五四广场附近吃饭休息，不建议跨城跑远。"],["建议起飞前3小时以上","前往胶东机场","优先考虑地铁8号线直达；实时核对运营时间、车程和航班值机截止时间。"],["21:00以后","青岛飞杭州","航班号、起飞时间和到达时间以最终机票为准。"]],meal:"午餐在青岛站/五四广场周边就近解决；返程日不安排需要排长队的餐厅。",cost:"高铁、地铁/网约车、餐饮按实际票价；预留交通机动预算。"}
+]},
+cloud:{note:"阴天方案：保留海岸线，但减少远距离步行；把老城街区和室内休息作为节奏缓冲。",days:[
+{title:"初见青岛",place:"杭州 → 青岛",intro:"深夜抵达，入住休息。",stops:[["21:55","杭州萧山机场起飞","按机票时间办理值机。"],["约23:50","抵达胶东机场","核对地铁末班；错过则网约车。"],["深夜","五四广场附近入住","提前联系酒店确认深夜入住。"]],meal:"提前准备简单夜宵。",cost:"按实际交通消费。"},
+{title:"海风与旧城",place:"五四广场 · 奥帆中心 · 老城",intro:"阴天适合看城市轮廓，不必强求海面颜色。",stops:[["10:00","五四广场","短暂停留看浮山湾。"],["11:00","奥帆中心外围","若风大，只走港湾内侧，不去无遮蔽的长堤。"],["12:30","午餐：鱼水饺 / 青岛家常菜","船歌鱼水饺万象城店可作备选，参考人均约¥100、营业10:00–21:00，需再次确认。"],["14:00","栈桥与中山路","看海鸥、走老城；阴天能见度差时把栈桥停留控制在30分钟左右。"],["16:00","咖啡馆或商场休息","不安排连续户外步行。"]],meal:"鱼水饺、蛤蜊等青岛菜。",cost:"参考船歌人均约¥100；其余按实际。"},
+{title:"向北看海",place:"青岛 → 威海",intro:"保留火炬八街，但按风力决定是否走到海边。",stops:[["上午","退房并乘高铁","按12306实际车次选择青岛站或青岛北站。"],["中午","抵达威海、酒店寄存行李","优先公交或网约车，天气差时不拖行李长距离步行。"],["下午","火炬八街","阴天可拍坡道与海岸层次；若风大缩短停留。"],["随后","咖啡馆 / 室内休息","不强制前往海水浴场。"],["晚餐","威海海鲜家常菜","老妈疙瘩汤渔港路店可作备选，参考人均¥89；营业时间以门店为准。"]],meal:"海肠捞饭或海鲜疙瘩汤，点海鲜前先确认时价。",cost:"高铁按实际；餐饮参考人均¥89上下。"},
+{title:"最后的海岸线",place:"威海 → 青岛 → 杭州",intro:"返程优先，减少户外活动。",stops:[["上午","威海站乘高铁回青岛","选择留足机场缓冲的车次。"],["中午","青岛市区休息","不跑远景点，车站或五四广场周边用餐。"],["起飞前至少3小时","前往胶东机场","地铁8号线直达方案需核实当日运营。"],["21:00以后","飞回杭州","以机票为准。"]],meal:"就近简餐。",cost:"按实际票价。"}
+]},
+rain:{note:"雨天方案：不把海边当主活动。优先博物馆、商场、咖啡馆；湿滑路面减少步行。",days:[
+{title:"初见青岛",place:"杭州 → 青岛",intro:"深夜抵达，直接入住。",stops:[["21:55","杭州起飞","按机票时间。"],["约23:50","胶东机场","地铁末班不确定时直接网约车。"],["深夜","酒店入住","五四广场附近。"]],meal:"自备简餐。",cost:"按实际。"},
+{title:"城市与室内",place:"五四广场 · 室内休闲",intro:"雨天不安排长距离海岸徒步，选择有遮蔽的城市活动。",stops:[["10:00","睡到自然醒、早餐","雨天不赶早。"],["11:00","青岛市博物馆（备选）","地址：崂山区梅岭东路51号；冬季参考开放9:00–16:30、16:00停止入场，周一闭馆；免费开放政策以官方公告为准。当天为周二，仍须核对预约和展览公告。"],["13:00","午餐","可在馆区附近或返回市区就餐，避免为了网红店跨区。"],["15:00","五四广场周边商场 / 咖啡馆","室内休息，雨停且路面安全再短暂看海。"],["傍晚","回酒店附近晚餐","选择青岛菜、鱼水饺或蛤蜊。"]],meal:"船歌鱼水饺万象城店为备选，参考人均约¥100；以门店当日营业为准。",cost:"博物馆免费政策以官方为准；餐饮参考人均¥100。"},
+{title:"向北看海",place:"青岛 → 威海 · 室内优先",intro:"抵达威海后先入住；雨势明显时不在火炬八街坡道久留。",stops:[["上午","高铁前往威海","车次以12306为准。"],["中午","酒店寄存 / 入住","火炬八街附近。"],["下午","火炬八街短暂停留","仅在雨势小、路面安全时拍照；否则直接取消户外段。"],["随后","室内咖啡馆或商场","让行程留白，不为打卡冒雨。"],["晚餐","威海家常海鲜","老妈疙瘩汤渔港路店可作候选；参考营业11:00–13:30、17:00–20:30，人均¥89，需电话确认。"]],meal:"海肠捞饭、疙瘩汤；海鲜时价先问清。",cost:"高铁按实际；餐饮参考¥89/人。"},
+{title:"返程日",place:"威海 → 青岛 → 杭州",intro:"雨雪天气交通波动更大，尽量选择更早的高铁回青岛。",stops:[["上午","威海站 → 青岛","预留车站进站时间和延误缓冲。"],["中午","青岛站/市区室内休息","不安排景点。"],["起飞前至少3小时","前往胶东机场","地铁或网约车根据天气、运营情况选择。"],["21:00以后","飞回杭州","以最终航班为准。"]],meal:"车站或机场内简餐。",cost:"交通餐饮按实际。"}
+]},
+snow:{note:"雪天方案：优先安全与交通稳定。海边只在道路清理、无结冰且风浪允许时短暂停留。",days:[
+{title:"初见青岛",place:"杭州 → 青岛",intro:"落地后不安排夜间户外活动。",stops:[["21:55","杭州起飞","按机票时间。"],["约23:50","抵达胶东机场","关注航班和地面交通；若有降雪，优先选择安全网约车或机场官方交通。"],["深夜","入住","确认酒店可深夜办理入住。"]],meal:"准备简单食物和热饮。",cost:"以实际交通为准。"},
+{title:"室内为主",place:"青岛市区",intro:"雪天不走长海岸线，避免礁石、台阶和坡道结冰。",stops:[["10:30","慢起床、早餐","先查看道路和景区公告。"],["11:30","青岛市博物馆（备选）","冬季参考9:00–16:30、16:00停止入场，周一闭馆；免费开放信息和预约要求以官方公告为准。若道路不安全则取消。"],["13:30","午餐","选择室内、离当前位置近的餐馆。"],["15:00","商场 / 咖啡馆休息","不强行前往栈桥、礁石区或海边长堤。"],["傍晚","酒店附近用餐","早点回酒店，关注降雪和交通信息。"]],meal:"鱼水饺或青岛家常菜，避免远距离觅食。",cost:"餐饮按实际消费。"},
+{title:"谨慎前往威海",place:"青岛 → 威海",intro:"如铁路正常运行则乘高铁；若官方发布停运或大面积晚点，优先保障住宿和行程安全。",stops:[["出发前","确认铁路运行状态","12306查看车次状态，不因既定计划冒险赶车。"],["上午/中午","高铁至威海","仅在车次正常时出发；否则联系酒店调整入住。"],["抵达后","直接前往酒店","不拖行李在雪地步行。"],["下午","室内休息","火炬八街和国际海水浴场在结冰、强风或降雪时取消。"],["晚餐","酒店附近热食","优先近距离、营业确定的店。"]],meal:"热汤、家常菜；海鲜店需先确认营业。",cost:"交通按实际；可能产生改签或住宿调整费用。"},
+{title:"安全返程",place:"威海 → 青岛 → 杭州",intro:"雪天返程要把缓冲放大；铁路或航班异常时及时联系承运方。",stops:[["尽早","确认威海至青岛高铁","优先选择较早且状态正常的车次。"],["抵达青岛后","根据路况前往机场","不要把地铁、道路畅通视为必然；预留更多时间。"],["21:00以后","青岛飞杭州","若天气影响航班，以航空公司通知为准，保留改签和住宿凭证。"]],meal:"车站/机场就近简餐。",cost:"预留交通变更与应急支出。"}
+]}
+};
+let weather='sun',day=0;
+function renderDay(){const d=plans[weather].days[day];document.getElementById('weatherNote').textContent=plans[weather].note;
+document.querySelectorAll('[data-weather]').forEach(b=>b.classList.toggle('active',b.dataset.weather===weather));document.querySelectorAll('[data-day]').forEach(b=>b.classList.toggle('active',+b.dataset.day===day));
+document.getElementById('dayContent').innerHTML=`<div class="label">${['02.01 MON','02.02 TUE','02.03 WED','02.04 THU'][day]} · ${d.place}</div><h2>${d.title}</h2><p class="sub">${d.intro}</p><div class="timeline">${d.stops.map(s=>`<div class="stop"><div class="time">${s[0]}</div><h3>${s[1]}</h3><p>${s[2]}</p></div>`).join('')}</div><div class="card"><div class="label">Food notes</div><h3>吃什么</h3><p>${d.meal}</p></div><div class="card"><div class="label">Budget & transit</div><h3>费用与交通</h3><p>${d.cost}</p></div><div class="toolbar"><button class="textbtn" onclick="window.print()">打印当天行程</button><button class="textbtn" onclick="document.getElementById('essentials').scrollIntoView()">查看实用信息</button></div>`;
+}
+document.querySelectorAll('[data-weather]').forEach(b=>b.addEventListener('click',()=>{weather=b.dataset.weather;renderDay()}));document.querySelectorAll('[data-day]').forEach(b=>b.addEventListener('click',()=>{day=+b.dataset.day;renderDay()}));renderDay();
+document.querySelectorAll('[data-page]').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));document.getElementById(b.dataset.page).classList.add('active');document.querySelectorAll('[data-page]').forEach(x=>x.classList.toggle('active',x===b));window.scrollTo({top:0,behavior:'smooth'})}));
+const checklist=['身份证','手机与充电器','充电宝（符合民航规定）','保暖外套与防风层','围巾、手套、帽子','防滑鞋','常用药与个人用品','耳机','酒店与车票信息','返程航班信息'];
+document.getElementById('packing').innerHTML=checklist.map((x,i)=>`<label class="check"><input type="checkbox" data-check="${i}">${x}</label>`).join('');
+let expenses=JSON.parse(localStorage.getItem('qw-expenses')||'[]'),journals=JSON.parse(localStorage.getItem('qw-journals')||'[]');
+function drawExpenses(){document.getElementById('expenseTotal').textContent='累计支出：¥'+expenses.reduce((a,b)=>a+b.amount,0).toFixed(2);document.getElementById('expenseList').innerHTML=expenses.map((e,i)=>`<div class="check"><span>${e.name}　¥${e.amount.toFixed(2)}</span><button class="textbtn" onclick="removeExpense(${i})">删除</button></div>`).join('')}
+window.removeExpense=i=>{expenses.splice(i,1);localStorage.setItem('qw-expenses',JSON.stringify(expenses));drawExpenses()};
+document.getElementById('addExpense').onclick=()=>{let name=document.getElementById('expenseName').value.trim(),amount=Number(document.getElementById('expenseAmount').value);if(!name||!amount||amount<0)return;expenses.push({name,amount});localStorage.setItem('qw-expenses',JSON.stringify(expenses));document.getElementById('expenseName').value='';document.getElementById('expenseAmount').value='';drawExpenses()};drawExpenses();
+function drawJournals(){document.getElementById('journalList').innerHTML=journals.map((j,i)=>`<div class="card"><div class="label">${j.day}</div><p>${j.text.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}</p><button class="textbtn" onclick="removeJournal(${i})">删除</button></div>`).join('')}
+window.removeJournal=i=>{journals.splice(i,1);localStorage.setItem('qw-journals',JSON.stringify(journals));drawJournals()};
+document.getElementById('saveJournal').onclick=()=>{let text=document.getElementById('journalText').value.trim();if(!text)return;journals.unshift({day:document.getElementById('journalDay').value,text});localStorage.setItem('qw-journals',JSON.stringify(journals));document.getElementById('journalText').value='';drawJournals()};drawJournals();
+document.getElementById('photoInput').onchange=e=>{document.getElementById('photoPreview').innerHTML='';[...e.target.files].forEach(f=>{let url=URL.createObjectURL(f),img=document.createElement('img');img.src=url;img.style='width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:12px';document.getElementById('photoPreview').appendChild(img)})};
+</script>
+</body></html>
